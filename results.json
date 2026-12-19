@@ -1,0 +1,131 @@
+{
+  "1000": {
+    "seconds": 2.7,
+    "usage": {
+      "prompt_tokens": 15563,
+      "completion_tokens": 68,
+      "total_tokens": 15631,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48
+      }
+    },
+    "invalid_citations": [],
+    "recall": {
+      "decisions": "0/0",
+      "contradictions": "0/0",
+      "tasks": "0/0"
+    },
+    "result": {
+      "decisions": [],
+      "contradictions": [],
+      "open_tasks": []
+    }
+  },
+  "10000": {
+    "seconds": 7.8,
+    "usage": {
+      "prompt_tokens": 163623,
+      "completion_tokens": 360,
+      "total_tokens": 163983,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302
+      }
+    },
+    "invalid_citations": [],
+    "recall": {
+      "decisions": "1/1",
+      "contradictions": "0/1",
+      "tasks": "1/1"
+    },
+    "result": {
+      "decisions": [
+        {
+          "claim": "harga kopi naik jadi Rp12.000 mulai Senin",
+          "cite": [
+            1234
+          ]
+        }
+      ],
+      "contradictions": [],
+      "open_tasks": [
+        {
+          "claim": "Blue buat thumbnail sebelum Jumat",
+          "cite": [
+            9876
+          ]
+        }
+      ]
+    }
+  },
+  "50000": {
+    "seconds": 42.6,
+    "usage": {
+      "prompt_tokens": 821011,
+      "completion_tokens": 846,
+      "total_tokens": 821857,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 694
+      }
+    },
+    "invalid_citations": [],
+    "recall": {
+      "decisions": "3/3",
+      "contradictions": "2/2",
+      "tasks": "2/2"
+    },
+    "result": {
+      "decisions": [
+        {
+          "claim": "harga kopi naik jadi Rp12.000 mulai Senin",
+          "cite": [
+            1234
+          ]
+        },
+        {
+          "claim": "supplier gula diganti ke Toko Bibit Mekar Mukti",
+          "cite": [
+            23456
+          ]
+        },
+        {
+          "claim": "promo akhir tahun diskon 50% untuk voucher",
+          "cite": [
+            45678
+          ]
+        }
+      ],
+      "contradictions": [
+        {
+          "claim": "stok gula tinggal 3 karung, tetapi juga dikatakan masih 13 karung dan aman",
+          "cite": [
+            3456,
+            34567
+          ]
+        }
+      ],
+      "open_tasks": [
+        {
+          "claim": "Blue membuat thumbnail sebelum Jumat",
+          "cite": [
+            9876
+          ]
+        },
+        {
+          "claim": "Ren posting voting ke X pagi ini",
+          "cite": [
+            43210
+          ]
+        }
+      ]
+    }
+  }
+}
